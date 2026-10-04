@@ -1,0 +1,9 @@
+import { MapPin, Phone, WalletCards } from 'lucide-react';
+import { mockOrders } from '@/data/orders';
+import { formatPrice } from '@/lib/format';
+import { AdminOrderActions } from '@/components/admin/AdminOrderActions';
+
+export default function AdminOrderDetailsPage({ params }: { params: { id: string } }) {
+  const order = mockOrders.find((item) => item.id === params.id) ?? { ...mockOrders[0], id: params.id };
+  return <div className="mx-auto max-w-5xl"><p className="text-sm text-zinc-500">Order details</p><div className="mt-1 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"><h2 className="text-3xl font-black">#{order.id}</h2><strong className="text-2xl text-crimson">{formatPrice(order.total)}</strong></div><div className="mt-7 grid gap-6 lg:grid-cols-[1fr_.9fr]"><section className="rounded-3xl border border-zinc-200 bg-white p-6"><h3 className="text-xl font-black">Items</h3><div className="mt-5 divide-y divide-zinc-100">{order.items.map((item) => <div key={item.name} className="flex items-center justify-between gap-3 py-4 first:pt-0 last:pb-0"><div><strong className="text-sm">{item.name}</strong><p className="mt-1 text-xs text-zinc-500">Quantity {item.quantity}</p></div><strong className="text-sm">{formatPrice(item.price * item.quantity)}</strong></div>)}</div></section><section className="rounded-3xl border border-zinc-200 bg-white p-6"><h3 className="text-xl font-black">Customer</h3><div className="mt-5 space-y-4 text-sm text-zinc-600"><p className="flex gap-3"><Phone className="h-4 w-4 text-crimson" />{order.customer} • {order.phone}</p><p className="flex gap-3"><MapPin className="h-4 w-4 text-crimson" />{order.address ?? 'Takeaway from restaurant'}</p><p className="flex gap-3"><WalletCards className="h-4 w-4 text-crimson" />{order.payment}</p></div></section></div><section className="mt-6 rounded-3xl border border-zinc-200 bg-white p-6"><AdminOrderActions initialStatus={order.status} /></section></div>;
+}

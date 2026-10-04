@@ -1,0 +1,2 @@
+import { EmptyState } from '@/components/shared/EmptyState';
+export default function FavoritesPage() { return <div className="min-h-screen bg-ivory px-4 pb-24 pt-32"><div className="mx-auto max-w-4xl"><p className="text-xs font-bold uppercase tracking-[.24em] text-crimson">Account</p><h1 className="mt-3 text-4xl font-black text-ink sm:text-6xl">Favorites</h1><div className="mt-8"><EmptyState title="No saved favorites yet." description="Tap the heart on menu items to build a personalized list in the production experience." /></div></div></div>; }

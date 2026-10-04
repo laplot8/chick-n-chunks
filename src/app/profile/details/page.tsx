@@ -1,0 +1,2 @@
+import { ProfileDetailsForm } from '@/components/auth/ProfileDetailsForm';
+export default function ProfileDetailsPage() { return <div className="min-h-screen bg-ivory px-4 pb-24 pt-32"><div className="mx-auto max-w-3xl"><p className="text-xs font-bold uppercase tracking-[.24em] text-crimson">Account</p><h1 className="mt-3 text-4xl font-black text-ink sm:text-6xl">Profile Details</h1><ProfileDetailsForm /></div></div>; }

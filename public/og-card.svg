@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111111"/>
+  <circle cx="930" cy="180" r="280" fill="#D71920" opacity=".18"/>
+  <circle cx="1040" cy="520" r="220" fill="#F4B942" opacity=".12"/>
+  <rect x="90" y="105" width="98" height="98" rx="28" fill="#D71920"/>
+  <text x="139" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="white">CNC</text>
+  <text x="90" y="315" font-family="Arial, sans-serif" font-size="76" font-weight="900" fill="white">CHICK N CHUNKS</text>
+  <text x="90" y="390" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#F4B942">CRAVINGS? WE’VE GOT THE CHUNKS.</text>
+  <text x="90" y="458" font-family="Arial, sans-serif" font-size="24" fill="#D6D3D1">Premium fast food • Free delivery • Delivery &amp; takeaway</text>
+</svg>
